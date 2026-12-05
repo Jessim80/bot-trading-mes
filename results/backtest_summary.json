@@ -1,15 +1,15 @@
 {
-  "period": "18/09/2026 → 27/11/2026",
+  "period": "25/09/2026 → 04/12/2026",
   "stats": {
     "days": 50,
-    "trades": 26,
-    "win_rate": 34.6,
-    "avg_win": 117.61,
-    "avg_loss": -125.62,
-    "profit_factor": 0.5,
-    "expectancy_r": -0.287,
-    "total_pnl": -1077.0,
-    "max_drawdown": 1404.25,
+    "trades": 28,
+    "win_rate": 32.1,
+    "avg_win": 133.33,
+    "avg_loss": -114.12,
+    "profit_factor": 0.55,
+    "expectancy_r": -0.246,
+    "total_pnl": -968.25,
+    "max_drawdown": 1556.75,
     "max_loss_streak": 7
   },
   "validated": false,
@@ -27,5 +27,5 @@
     "max_range_atr": 0.6,
     "trend_filter": true
   },
-  "generated": "2026-11-28T16:43:53.719403+00:00"
+  "generated": "2026-12-05T16:55:45.339800+00:00"
 }
